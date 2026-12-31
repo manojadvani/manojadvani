@@ -23,7 +23,7 @@ For team projects, I describe only the part I did.
 |---|---|---|
 | **Bank portfolio migration**<br>Team of 5, Ivey case | Screened 210 clients on risk and payback, which left 171 to migrate. Then built the 5-year profit model: $16.8M before the purchase price, $9.4M after, and payback in 2.3 years. | Excel, financial modelling |
 | **GreenVault supplier decision**<br>Team of 5, Ivey case | Built the investment case for a $270K co-investment. It cleared the 15% hurdle narrowly, with an NPV of $6.2K and an IRR of 15.9%. | NPV, IRR |
-| **North & Maple growth plan**<br>Team, Ivey case | Forecast revenue and cash for a grocery rollout from 80 to 640 stores. Revenue doubled to $4.41M by 2028, with cash staying above $600K. | Revenue and cash forecasting |
+| **North & Maple growth plan**<br>Team, Ivey case | Forecast revenue and cash for a grocery rollout from 80 to 640 stores. The plan would double revenue to $4.41M by 2028 and keep cash above $600K. | Revenue and cash forecasting |
 | **Mystery Books bonus review**<br>Individual, Ivey case | Found 4 aggressive accounting choices behind a CEO's bonus, restated net income and redesigned the bonus plan. | Financial statement analysis |
 | **Zignago Vetro analysis**<br>Team of 5, University of Florence | Did the ratio and cash flow analysis of the company's financial statements, and worked on the final report. | Ratio and cash flow analysis |
 
