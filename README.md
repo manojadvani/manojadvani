@@ -9,7 +9,7 @@ I'm a Business Analytics student at Ivey Business School, Western University. Be
 | Project | What I did | Tools |
 |---|---|---|
 | **Mortgage lending analysis** (individual, Ivey) | Compared 6 logistic and lasso models on 76,132 applications. AUC went from 0.69 to 0.73, and a bootstrap found an 8.2 to 9.3 point approval gap the models couldn't explain. | R |
-| **Bank portfolio migration** (team of 5, Ivey case project) | Built a 5-year profitability model for 210 clients. A 5,000-run Monte Carlo put the chance of not recovering the purchase price at 15.5%. | Simulation, financial modelling |
+| **Bank portfolio migration** (team of 5, Ivey case project) | My part was the first two questions. I screened 210 clients on risk and payback, which left 171 to migrate, then built the 5-year profit model: $16.8M before the purchase price, $9.4M after, and payback in 2.3 years. | Excel, financial modelling |
 | **Hospital capacity plan** (team of 5, Ivey case project) | Forecast seasonal demand and allocated a $15M budget to 102 beds, cutting unplaced patients from about 147 to about 91 a week. | Excel Solver, Monte Carlo |
 | **Trade and GDP** (undergraduate) | Econometric analysis of trade and GDP from 1980 to 2022. | R |
 
